@@ -15,4 +15,9 @@ EcoOptimizers operates through an intuitive sidebar interface with four speciali
 - 🌱 **Carbon Accounting** - Track CO₂ savings per change
 - ⚙️ **Customizable Rules** - Adjust thresholds per project
 
+Watch EcoOptimizers in action:
+
+- [Detecting Code Smells](https://drive.google.com/file/d/1Uyz0fpqjWVZVe_WXuJLB0bTtzOvjhefu/view?usp=sharing) 🔍
+- [Refactoring Code Smells](https://drive.google.com/file/d/1LQFdnKhuZ7nQGFEXZl3HQtF3TFgMJr6F/view?usp=sharing) 🔧
+
 [[Getting Started]] →

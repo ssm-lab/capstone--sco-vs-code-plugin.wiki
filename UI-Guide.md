@@ -1,5 +1,3 @@
-# UI Guide
-
 ## Sidebar Panel Organization
 
 The left sidebar hosts four distinct views that form the core of the EcoOptimizers interface:

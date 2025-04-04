@@ -1,5 +1,3 @@
-# Refactoring Procedures
-
 ## Initiating Refactors
 
 EcoOptimizers provides multiple pathways to initiate code improvements:
@@ -12,14 +10,14 @@ EcoOptimizers provides multiple pathways to initiate code improvements:
      - "Refactor Smell" (targets only the current instance)
      - "Refactor All of this [Type]" (applies to all occurrences in the file)
   
-![](assets/refactor-comparison.png)
+![User can see the screen be split into the current version of code versus the refactored version.The Refactoring Details view on the left shows information like refactoring smell type, energy saved, carbon saved, files affected by the refactor, etc. On the bottom  right corner, user can either accept or reject these changes.](assets/refactor-comparison.png)
 
 2. **From the Sidebar**:  
    In the Code Smells panel:
    - Click a smell's wrench icon to refactor that specific instance
    - Click a file's wrench icon to see a menu of all smell types present in that file, then select which type to refactor comprehensively
 
-![](assets/refactor-all-of-type.png)
+![Clicking on the Tools icon, triggers extension to refactor all smells of a particular type.](assets/refactor-all-of-type.png)
 
 3. **From the Command Palette**:  
    Use "Eco: Refactor All of this [Type]" to initiate bulk refactoring after selecting a target file through the subsequent prompt.

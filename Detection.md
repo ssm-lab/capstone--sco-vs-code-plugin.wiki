@@ -9,7 +9,7 @@ To analyze specific portions of your codebase:
 3. For file-specific analysis, click the magnifying glass next to the individual file.
 4. The interface will display a progress indicator during analysis. Upon completion, detected smells appear as nested items beneath the file.
 
-![](assets/detected-smells.png)
+![Red squiggly lines show the smell detection in code.](assets/detected-smells.png)
 
 Each detected smell entry shows:
 
@@ -29,8 +29,8 @@ For developers who prefer continuous feedback, EcoOptimizers offers two automati
 
 The leaf icon serves as a toggle:
 
-![](assets/toggle-linting.png)
-![](assets/toggle-linting-on.png)
+![Location of white leaf-shaped button is in the top right corner. The white color indicates its not yet been activated.](assets/toggle-linting.png)
+![Location of green leaf-shaped button is in the top right corner. The green color indicates its been activated.](assets/toggle-linting-on.png)
 
 - Green outline: Automatic detection active
 - White outline: Manual detection only

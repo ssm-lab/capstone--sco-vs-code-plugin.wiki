@@ -2,7 +2,7 @@
 
 ## Understanding the Metrics Panel
 
-![](assets/carbon-metrics.png)
+![Carbon Metrics view is displayed on the sidebar with various details on each file.](assets/carbon-metrics.png)
 
 The Carbon Metrics panel provides tangible evidence of your sustainability impact through several organizational levels:
 

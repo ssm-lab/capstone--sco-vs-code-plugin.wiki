@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation Process
 
 Before you can begin optimizing your code, you'll need to install both the VS Code extension and its supporting Python backend. The installation process is straightforward but requires attention to a few key details:
@@ -17,7 +15,7 @@ Before you can begin optimizing your code, you'll need to install both the VS Co
 
    This will install the necessary dependencies and start the backend server on the default port (8000). Keep this server running during your development sessions for full functionality. The extension will gracefully degrade to cached results if the server becomes unavailable, ensuring you can still access previously detected code smells.
 
-## Initial Workspace Configuration  
+## Initial Workspace Configuration
 
 Upon first launch, EcoOptimizers needs to understand which parts of your project to analyze. The configuration process is simple but crucial:
 

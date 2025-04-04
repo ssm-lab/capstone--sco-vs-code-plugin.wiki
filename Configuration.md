@@ -1,10 +1,8 @@
-# Configuration
-
 ## Filter Panel Capabilities
 
 The Filter Smells panel offers granular control over what gets detected and how:
 
-![](assets/filters.png)
+![All filter smells in the designated Filter Smells view have been selected.](assets/filters.png)
 
 1. **Smell Type Toggles**:  
    Simple on/off switches for each of the eight supported smell types:
@@ -25,8 +23,8 @@ The Filter Smells panel offers granular control over what gets detected and how:
    - **Long Message Chain**: Minimum call chain length (default: 5)
    - **Long Parameter List**: Minimum parameters (default: 5)
 
-![](assets/change-smell-thresholds.png)
-![](assets/active-change-thresholds.png)
+![Available options and settings under each dropdown. Some examples include threshold and lambda length.](assets/change-smell-thresholds.png)
+![User can enter a new threshold value in the top action menu.](assets/active-change-thresholds.png)
 
 3. **Preset Management**:  
    Convenience buttons at the panel bottom provide:
@@ -34,7 +32,7 @@ The Filter Smells panel offers granular control over what gets detected and how:
    - "Deselect All": Disable all detection
    - "Reset Defaults": Restore factory settings
 
-![](assets/filter-menu.png)
+![Click on the three-dots menu to see the options to deselect/select all smells or set filter defaults.](assets/filter-menu.png)
 
 ## Practical Configuration Tips
 
@@ -58,7 +56,7 @@ All filter settings persist between VS Code sessions and are workspace-specific,
 
 EcoOptimizers offers multiple ways to personalize how code smells appear in your editor:
 
-![](assets/settings-page.png)
+![EcoOptimizer can be found as a seperate menu item in the Settings page.](assets/settings-page.png)
 
 1. **Highlight Style Selection**:  
    Accessible through VS Code settings (File > Preferences > Settings > Extensions > EcoOptimizers), choose from three visual treatments:
