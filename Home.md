@@ -1,6 +1,6 @@
 # EcoOptimizers Wiki Hub
 
-[[Installation]] | [[UI Guide]] | [[Detection]] | [[Refactoring]] | [[Metrics]] | [[Configuration]]
+[[Getting Started]] | [[UI Guide]] | [[Detection]] | [[Refactoring]] | [[Metrics]] | [[Configuration]]
 
 ![EcoOptimizers Banner](assets/eco_logo.png)
 
@@ -15,4 +15,4 @@ EcoOptimizers operates through an intuitive sidebar interface with four speciali
 - 🌱 **Carbon Accounting** - Track CO₂ savings per change
 - ⚙️ **Customizable Rules** - Adjust thresholds per project
 
-[[Getting Started →]]
+[[Getting Started]] →

@@ -9,6 +9,8 @@ To analyze specific portions of your codebase:
 3. For file-specific analysis, click the magnifying glass next to the individual file.
 4. The interface will display a progress indicator during analysis. Upon completion, detected smells appear as nested items beneath the file.
 
+![](assets/detected-smells.png)
+
 Each detected smell entry shows:
 
 - The specific smell type (e.g., "Long Lambda Function")
@@ -27,8 +29,11 @@ For developers who prefer continuous feedback, EcoOptimizers offers two automati
 
 The leaf icon serves as a toggle:
 
-- 🌿 Green outline: Automatic detection active
-- ⚪ White outline: Manual detection only
+![](assets/toggle-linting.png)
+![](assets/toggle-linting-on.png)
+
+- Green outline: Automatic detection active
+- White outline: Manual detection only
 
 ## Handling Modified Files
 
@@ -39,3 +44,5 @@ When you edit a file that's been previously analyzed, EcoOptimizers intelligentl
 3. The description text on the file says "outdated".
 
 This design prevents you from acting on potentially stale detection results while clearly indicating which files need fresh analysis. Simply click the magnifying glass icon to update the file's smell detection.
+
+[[Refactoring]] →

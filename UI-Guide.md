@@ -26,13 +26,19 @@ EcoOptimizers uses a system of icons and visual indicators to communicate the st
 
 - **File Status Icons**:  
   The circular icon preceding each file name in the Code Smells panel tells you at a glance the analysis status:
-  - ⚪ Gray circle: The file hasn't been analyzed yet
-  - ✅ Blue checkmark: Analysis complete, no smells found
-  - 🟢 Green checkmark: Analysis complete, smells detected
-  - ⚠️ Yellow warning triangle: File modified since last analysis
+  - Gray circle: The file hasn't been analyzed yet
+  - Blue checkmark: Analysis complete, no smells found
+  - Green checkmark: Analysis complete, smells detected
+  - Yellow warning triangle: File modified since last analysis
+
+![view of ecooptimizer status icons](assets/ui-guide-status-icons.png)
 
 - **Action Icons**:  
   Each file and folder entry includes interactive icons on the right side:
   - 🔍 Magnifying glass: Initiate smell detection
   - 🛠️ Wrench: Refactor all detected smells of a particular type
   Individual smell entries also feature the wrench icon for targeted refactoring of specific instances.
+
+![view of ecooptimizer command icons](assets/ui-guide-tree-commands.png)
+
+[[Detection]] →

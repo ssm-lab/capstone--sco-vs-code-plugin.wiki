@@ -2,6 +2,8 @@
 
 ## Understanding the Metrics Panel
 
+![](assets/carbon-metrics.png)
+
 The Carbon Metrics panel provides tangible evidence of your sustainability impact through several organizational levels:
 
 1. **Workspace Summary**:  
