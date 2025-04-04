@@ -4,7 +4,7 @@
 
 The left sidebar hosts four distinct views that form the core of the EcoOptimizers interface:
 
-| ![VS Code window with python file open and ecooptimizer sidebar open on the left.](assets\vscode-window-4-panels.png) |
+| ![VS Code window with python file open and ecooptimizer sidebar open on the left.](assets/vscode-window-4-panels.png) |
 | :-------------------------------------------------------------------------------------------------------------------: |
 |                                    *Vscode window with ecooptimizer sidebar open*                                     |
 
@@ -36,4 +36,3 @@ EcoOptimizers uses a system of icons and visual indicators to communicate the st
   - 🔍 Magnifying glass: Initiate smell detection
   - 🛠️ Wrench: Refactor all detected smells of a particular type
   Individual smell entries also feature the wrench icon for targeted refactoring of specific instances.
-  
